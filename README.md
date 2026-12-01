@@ -1,4 +1,4 @@
-# Olá, sou Francisco Viana👋
+# Olá, sou Francisco Viana😸
 
 Atualmente, curso o 3º semestre de Análise e Desenvolvimento de Sistemas. Focado em desenvolvimento
 back-end com Java e SQL, e em front-end com JavaScript/TypeScript. 
